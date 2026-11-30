@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>My Object</h2>
+<p id="demo"></p>
+
+<script>
+// Steps 1-2: the person object
+const person = {
+ firstName: "John",
+ lastName: "Doe",
+ age: 50,
+ fullName : function(){
+  return this.firstName + " " + this.lastName;}
+  };
+// Step 3: change the age
+person.age = 51;
+// Show the result
+document.getElementById("demo").innerHTML = person.fullName() + " is " + person.age;
+</script>
+
+</body>
+</html>
