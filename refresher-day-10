@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Arrays</h2>
+<p id="demo"></p>
+
+<script>
+// Step 1: create the array
+const points = [40,100,1,5,25];
+// Step 2: add a number
+points.push(10);
+// Step 3: sort the numbers
+points.sort(function(a,b){return a-b});
+// Step 4: keep the numbers over 20
+let over20 = points.filter(function(value){return value>20});
+
+document.getElementById("demo").innerHTML = "All: " + points.join(", ") + "<br>Over 20: " + over20.join(", ");
+
+</script>
+
+</body>
+</html>
