@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Sets</h2>
+<p id="demo"></p>
+
+<script>
+const warm = new Set(["red", "yellow", "orange"]);
+let text = "";
+
+// Step 1: create the colors Set
+const colors = new Set (["red", "green", "red", "blue"]);
+// Step 2: add a color
+colors.add("yellow");
+// Step 3: the colors in both sets
+let common = warm.intersection(colors);
+// Step 4: list the common colors
+for (const x of common) {
+text += x + " ";
+} 
+document.getElementById("demo").innerHTML = colors.size + " colors. Warm: " + text;
+</script>
+
+</body>
+</html>
