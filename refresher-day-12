@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Maps</h2>
+<p id="demo"></p>
+
+<script>
+let total = 0;
+
+// Step 1: create the Map
+const fruits = new Map [(
+["apples", 500],
+["bananas", 300],
+["oranges", 200]
+)];
+// Step 2: remove an entry
+fruits.delete("bananas");
+// Step 3: add up the values
+
+document.getElementById("demo").innerHTML = "Size: " + fruits.size + ", Total: " + total;
+</script>
+
+</body>
+</html>
