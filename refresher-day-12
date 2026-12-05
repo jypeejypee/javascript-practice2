@@ -9,14 +9,17 @@
 let total = 0;
 
 // Step 1: create the Map
-const fruits = new Map [(
+const fruits = new Map ([
 ["apples", 500],
 ["bananas", 300],
 ["oranges", 200]
-)];
+]);
 // Step 2: remove an entry
 fruits.delete("bananas");
 // Step 3: add up the values
+
+for (const x of fruits.values()){
+total += x;}
 
 document.getElementById("demo").innerHTML = "Size: " + fruits.size + ", Total: " + total;
 </script>
