@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Math</h2>
+<p id="demo"></p>
+
+<script>
+let x = 4.7;
+
+// Step 1: round x to the nearest integer
+let rounded = Math.round(x); //5
+// Step 2: round x down
+let down = Math.floor(x); //4
+// Step 3: roll a dice
+let dice = Math.floor(Math.random()*6)+1; //math random is 0 to 0.99 so we use floor then add 1
+// Step 4: show the result
+document.getElementById("demo").innerHTML = rounded + ", " +  down + ", " +  dice;
+</script>
+
+</body>
+</html>
