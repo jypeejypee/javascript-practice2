@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript Data Types</h2>
+<p id="demo"></p>
+
+<script>
+const person = {firstName: "John", age: "50"};
+
+// Step 1: unpack firstName and age
+let {firstName,age} = person;
+// Step 2: convert age, then add 1
+let nextAge = Number(age) + 1;
+// Step 3: find the type of nextAge
+let type = typeof nextAge;
+// Step 4: add 1 without converting
+let wrong = age + 1;
+document.getElementById("demo").innerHTML = firstName + "<br>" + nextAge + "<br>" + type + "<br>" + wrong;
+</script>
+
+</body>
+</html>
