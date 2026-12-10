@@ -8,7 +8,7 @@
 <script>
 const person = {firstName: "John", age: "50"};
 
-// Step 1: unpack firstName and age
+
 let {firstName,age} = person;
 // Step 2: convert age, then add 1
 let nextAge = Number(age) + 1;
