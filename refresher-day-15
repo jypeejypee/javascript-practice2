@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Debug the Total</h2>
+<p id="demo"></p>
+
+<script>
+// This code has bugs. Follow the steps to fix them.
+let price = 20;
+let shipping = Number("5");
+let total = price + shipping;
+
+let message = "";
+if (total === 25) {
+  message = "Correct total";
+} else {
+  message = "Wrong total";
+}
+
+document.getElementById("demo").innerHTML = message + ": " + total + " " + typeof total; 
+</script>
+
+</body>
+</html>
