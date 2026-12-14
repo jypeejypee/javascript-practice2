@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Project</h1>
+<h2>Counter</h2>
+<p id = "counter" style = "font-size:40px"></p>
+
+<!-- function increaseCount() -->
+
+<button onClick = "increaseCount()">+</button>
+<button onClick = "decreaseCount()">-</button>
+<button onClick = "resetCount()">reset</button>
+<button onClick = "saveCount()">save</button>
+<button onClick = "loadCount()">load</button>
+
+<script>
+
+let count = 0;
+
+function updateCount(){
+document.getElementById("counter").innerHTML = count;
+}
+
+function increaseCount(){
+  count++;
+  updateCount();
+}
+
+function decreaseCount(){
+  count--;
+  updateCount();
+}
+
+function resetCount(){
+  count = 0;
+  updateCount();
+}
+
+function saveCount(){
+  localStorage.setItem("saved",count);
+  updateCount();
+}
+
+
+function loadCount(){
+  count = Number(localStorage.getItem("saved")??count);
+  updateCount();
+}
+
+
+updateCount();
+
+</script>
+</body>
+</html>
