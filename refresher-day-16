@@ -9,7 +9,7 @@
 let x = 15;
 let text = "";
 
-// Steps 1 to 4: try, throw, catch and finally
+// Steps 1 to 4: try,throw, catch and finally
 try {
 	if(x>10) {
 		throw new Error ("x is too high");
