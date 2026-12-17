@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2 id="title">Old Title</h2>
+<p class="note">First note</p>
+<p class="note">Second note</p>
+<ul id="list"></ul>
+
+<script>
+// Step 1: change the heading text
+document.getElementById("title").innerHTML = "My DOM Page";
+
+// Step 2: change the heading color
+document.getElementById("title").style.color = "blue";
+
+// Step 3: change the first note
+document.querySelector(".note").innerHTML = "Changed by JavaScript";
+
+// Step 4: create a list item and add it to the list
+const item = document.createElement("li");
+item.innerHTML = "New item";
+document.getElementById("list").appendChild(item);
+</script>
+
+</body>
+</html>
