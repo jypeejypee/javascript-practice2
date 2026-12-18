@@ -8,7 +8,7 @@
 <ul id="list"></ul>
 
 <script>
-// Step 1: change the heading text
+// Step 1:change the heading text
 document.getElementById("title").innerHTML = "My DOM Page";
 
 // Step 2: change the heading color
